@@ -5,8 +5,8 @@
 #   pip install -r requirements.txt -r api/requirements.txt -r requirements-dev.txt
 #   pytest api/
 
-pytest==9.1.1
+pytest==9.2.0
 
 # FastAPI's TestClient is a thin wrapper over httpx; importing it without httpx
 # installed fails at collection time rather than with a useful error.
-httpx==0.28.1
+httpx==0.29.0
