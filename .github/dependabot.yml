@@ -24,6 +24,10 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    # Hold brand-new releases for 7 days: hijacked versions (axios, ChainDrop,
+    # TanStack) were caught and pulled within hours. Security updates ignore this.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
     groups:
       backend-minor-patch:
@@ -35,6 +39,10 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    # Hold brand-new releases for 7 days: hijacked versions (axios, ChainDrop,
+    # TanStack) were caught and pulled within hours. Security updates ignore this.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
     groups:
       frontend-minor-patch:
@@ -46,6 +54,10 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    # Hold brand-new releases for 7 days: hijacked versions (axios, ChainDrop,
+    # TanStack) were caught and pulled within hours. Security updates ignore this.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
     groups:
       # The @angular/* packages pin each other with EXACT peer dependencies, and
@@ -66,6 +78,10 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    # Hold brand-new releases for 7 days: hijacked versions (axios, ChainDrop,
+    # TanStack) were caught and pulled within hours. Security updates ignore this.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
     groups:
       data-platform-minor-patch:
@@ -84,6 +100,10 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    # Hold brand-new releases for 7 days: hijacked versions (axios, ChainDrop,
+    # TanStack) were caught and pulled within hours. Security updates ignore this.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
 
   # --- GitHub Actions -------------------------------------------------------
@@ -95,6 +115,10 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    # Hold brand-new releases for 7 days: hijacked versions (axios, ChainDrop,
+    # TanStack) were caught and pulled within hours. Security updates ignore this.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
     groups:
       actions:
