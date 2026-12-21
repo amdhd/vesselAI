@@ -50,6 +50,11 @@
     "vitest": "^4.1.10"
   },
   "engines": {
-    "node": ">=24.22.1 <25"
+    "node": ">=24.24.0 <25"
+  },
+  "allowScripts": {
+    "prisma@5.22.0": true,
+    "@prisma/client@5.22.0": true,
+    "@prisma/engines@5.22.0": true
   }
 }
