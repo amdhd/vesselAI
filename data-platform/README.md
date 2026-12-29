@@ -55,7 +55,7 @@ vessels sitting near-stationary for extended periods (fuel burn / port congestio
 |------|------|--------------|
 | **DuckDB** | The warehouse engine (an embedded OLAP database, "SQLite for analytics") | Zero setup — it's just a file. Reads CSVs directly and processes data larger than RAM, so a full daily file loads fine on 16GB. |
 | **dbt Core** (+ dbt-duckdb) | Transform bronze → silver → gold in SQL | Industry-standard for versioned, tested, documented SQL transformations. *(Phase 2)* |
-| **Python 3.14** | The ingestion loader | Python 3.14.8 is validated with the pinned dbt and DuckDB stack. |
+| **Python 3.14** | The ingestion loader | Python 3.14.11 is validated with the pinned dbt and DuckDB stack. |
 | **Streamlit** | The dashboard | Turns gold tables into a UI in ~100 lines, no frontend build. *(Phase 4)* |
 
 ---
