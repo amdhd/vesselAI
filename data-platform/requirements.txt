@@ -1,6 +1,6 @@
 # VesselMind Data Platform — Python dependencies
 #
-# Use Python 3.14.8, matching CI and the production images:
+# Use Python 3.14.11, matching CI and the production images:
 #   python3.14 -m venv .venv
 #   source .venv/bin/activate
 #   pip install -r requirements.txt
